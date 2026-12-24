@@ -1,7 +1,7 @@
 # Star Trek Icons
 A set of icon svgs from Star Trek. Some of these are hand drawn. Others are sourced and scaled from [The Noun Project](https://thenounproject.com) and [Game-icons.net](https://game-icons.net). All attributions are included in the xml inside each svg.  
 
-![Example Home Assistant buttons using the icons](buttons.png)
+![Slideshow of all 35 icons with their names](icons.gif)
 
 # Installation
 There are three ways to add the icons to Home Assistant. The icon names are the same in each, only the part in front differs:
