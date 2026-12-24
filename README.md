@@ -144,17 +144,8 @@ Put the start for your installation method in front of the name, such as `star-t
 </table>
 <!-- gallery:end -->
 
-# Changing the icons
-After adding, renaming or changing an svg in `StarTrek`, rebuild the icon pack and the gallery, and commit the results:
-
-```sh
-uv run pack/build.py
-python3 gallery/build.py
-```
-
-The first command needs [uv](https://docs.astral.sh/uv/). If the icon is not your own, also credit it in `CREDITS.md` and `NOTICE`.
-
-People who installed from the Marketplace get the change once it is on the `main` branch. If you ever publish a GitHub release, they get new releases instead.
+# Contributing
+To add or change an icon, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 # License
 The code and packaging are licensed under [Apache 2.0](LICENSE). If you redistribute them, keep the credits in [NOTICE](NOTICE).
