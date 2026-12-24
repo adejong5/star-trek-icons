@@ -153,7 +153,7 @@ Put the start for your installation method in front of the name, such as `star-t
 <!-- gallery:end -->
 
 # Contributing
-To add or change an icon, see [CONTRIBUTING.md](CONTRIBUTING.md).
+Contributions are very welcome! To add or change an icon, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 # License
 The code and packaging are licensed under [Apache 2.0](LICENSE). If you redistribute them, keep the credits in [NOTICE](NOTICE).
