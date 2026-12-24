@@ -59,22 +59,24 @@ Put the start for your installation method in front of the name, such as `star-t
 
 <table>
 <tr>
-<td align="center" width="280"><img src="gallery/starfleet-badge.svg" width="96" height="96" alt="starfleet-badge"><br><code>starfleet-badge</code></td>
-<td align="center" width="280"><img src="gallery/starfleet-badge-outline.svg" width="96" height="96" alt="starfleet-badge-outline"><br><code>starfleet-badge-outline</code></td>
-<td align="center" width="280"><img src="gallery/starfleet-delta.svg" width="96" height="96" alt="starfleet-delta"><br><code>starfleet-delta</code></td>
+<td align="center" valign="top" width="420"><img src="gallery/starfleet-badge.svg" width="96" height="96" alt="starfleet-badge"><br><code>starfleet-badge</code></td>
+<td align="center" valign="top" width="420"><img src="gallery/starfleet-badge-outline.svg" width="96" height="96" alt="starfleet-badge-outline"><br><code>starfleet-badge-outline</code></td>
 </tr>
 <tr>
-<td align="center" width="280"><img src="gallery/starfleet-star.svg" width="96" height="96" alt="starfleet-star"><br><code>starfleet-star</code></td>
-<td align="center" width="280"><img src="gallery/starfleet-star-outline.svg" width="96" height="96" alt="starfleet-star-outline"><br><code>starfleet-star-outline</code></td>
-<td align="center" width="280"><img src="gallery/starfleet-command-star.svg" width="96" height="96" alt="starfleet-command-star"><br><code>starfleet-command-star</code></td>
+<td align="center" valign="top" width="420"><img src="gallery/starfleet-delta.svg" width="96" height="96" alt="starfleet-delta"><br><code>starfleet-delta</code></td>
+<td align="center" valign="top" width="420"><img src="gallery/starfleet-star.svg" width="96" height="96" alt="starfleet-star"><br><code>starfleet-star</code></td>
 </tr>
 <tr>
-<td align="center" width="280"><img src="gallery/starfleet-star-badge.svg" width="96" height="96" alt="starfleet-star-badge"><br><code>starfleet-star-badge</code></td>
-<td align="center" width="280"><img src="gallery/starfleet-star-badge-outline.svg" width="96" height="96" alt="starfleet-star-badge-outline"><br><code>starfleet-star-badge-outline</code></td>
-<td align="center" width="280"><img src="gallery/federation-full.svg" width="96" height="96" alt="federation-full"><br><code>federation-full</code></td>
+<td align="center" valign="top" width="420"><img src="gallery/starfleet-star-outline.svg" width="96" height="96" alt="starfleet-star-outline"><br><code>starfleet-star-outline</code></td>
+<td align="center" valign="top" width="420"><img src="gallery/starfleet-command-star.svg" width="96" height="96" alt="starfleet-command-star"><br><code>starfleet-command-star</code></td>
 </tr>
 <tr>
-<td align="center" width="280"><img src="gallery/federation-sparse.svg" width="96" height="96" alt="federation-sparse"><br><code>federation-sparse</code></td>
+<td align="center" valign="top" width="420"><img src="gallery/starfleet-star-badge.svg" width="96" height="96" alt="starfleet-star-badge"><br><code>starfleet-star-badge</code></td>
+<td align="center" valign="top" width="420"><img src="gallery/starfleet-star-badge-outline.svg" width="96" height="96" alt="starfleet-star-badge-outline"><br><code>starfleet-star-badge-outline</code></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="420"><img src="gallery/federation-full.svg" width="96" height="96" alt="federation-full"><br><code>federation-full</code></td>
+<td align="center" valign="top" width="420"><img src="gallery/federation-sparse.svg" width="96" height="96" alt="federation-sparse"><br><code>federation-sparse</code></td>
 </tr>
 </table>
 
@@ -82,22 +84,24 @@ Put the start for your installation method in front of the name, such as `star-t
 
 <table>
 <tr>
-<td align="center" width="280"><img src="gallery/uss-enterprise-nx-01-solid.svg" width="96" height="96" alt="uss-enterprise-nx-01-solid"><br><code>uss-enterprise-nx-01-solid</code></td>
-<td align="center" width="280"><img src="gallery/uss-enterprise-ncc-1701.svg" width="96" height="96" alt="uss-enterprise-ncc-1701"><br><code>uss-enterprise-ncc-1701</code></td>
-<td align="center" width="280"><img src="gallery/uss-enterprise-ncc-1701-solid.svg" width="96" height="96" alt="uss-enterprise-ncc-1701-solid"><br><code>uss-enterprise-ncc-1701-solid</code></td>
+<td align="center" valign="top" width="420"><img src="gallery/uss-enterprise-nx-01-solid.svg" width="96" height="96" alt="uss-enterprise-nx-01-solid"><br><code>uss-enterprise-nx-01-solid</code></td>
+<td align="center" valign="top" width="420"><img src="gallery/uss-enterprise-ncc-1701.svg" width="96" height="96" alt="uss-enterprise-ncc-1701"><br><code>uss-enterprise-ncc-1701</code></td>
 </tr>
 <tr>
-<td align="center" width="280"><img src="gallery/uss-enterprise-ncc-1701-a.svg" width="96" height="96" alt="uss-enterprise-ncc-1701-a"><br><code>uss-enterprise-ncc-1701-a</code></td>
-<td align="center" width="280"><img src="gallery/uss-enterprise-ncc-1701-b.svg" width="96" height="96" alt="uss-enterprise-ncc-1701-b"><br><code>uss-enterprise-ncc-1701-b</code></td>
-<td align="center" width="280"><img src="gallery/uss-enterprise-ncc-1701-d.svg" width="96" height="96" alt="uss-enterprise-ncc-1701-d"><br><code>uss-enterprise-ncc-1701-d</code></td>
+<td align="center" valign="top" width="420"><img src="gallery/uss-enterprise-ncc-1701-solid.svg" width="96" height="96" alt="uss-enterprise-ncc-1701-solid"><br><code>uss-enterprise-ncc-1701-solid</code></td>
+<td align="center" valign="top" width="420"><img src="gallery/uss-enterprise-ncc-1701-a.svg" width="96" height="96" alt="uss-enterprise-ncc-1701-a"><br><code>uss-enterprise-ncc-1701-a</code></td>
 </tr>
 <tr>
-<td align="center" width="280"><img src="gallery/uss-defiant-nx-74205.svg" width="96" height="96" alt="uss-defiant-nx-74205"><br><code>uss-defiant-nx-74205</code></td>
-<td align="center" width="280"><img src="gallery/uss-voyager-ncc-74656.svg" width="96" height="96" alt="uss-voyager-ncc-74656"><br><code>uss-voyager-ncc-74656</code></td>
-<td align="center" width="280"><img src="gallery/deep-space-nine.svg" width="96" height="96" alt="deep-space-nine"><br><code>deep-space-nine</code></td>
+<td align="center" valign="top" width="420"><img src="gallery/uss-enterprise-ncc-1701-b.svg" width="96" height="96" alt="uss-enterprise-ncc-1701-b"><br><code>uss-enterprise-ncc-1701-b</code></td>
+<td align="center" valign="top" width="420"><img src="gallery/uss-enterprise-ncc-1701-d.svg" width="96" height="96" alt="uss-enterprise-ncc-1701-d"><br><code>uss-enterprise-ncc-1701-d</code></td>
 </tr>
 <tr>
-<td align="center" width="280"><img src="gallery/klingon-bird-of-prey.svg" width="96" height="96" alt="klingon-bird-of-prey"><br><code>klingon-bird-of-prey</code></td>
+<td align="center" valign="top" width="420"><img src="gallery/uss-defiant-nx-74205.svg" width="96" height="96" alt="uss-defiant-nx-74205"><br><code>uss-defiant-nx-74205</code></td>
+<td align="center" valign="top" width="420"><img src="gallery/uss-voyager-ncc-74656.svg" width="96" height="96" alt="uss-voyager-ncc-74656"><br><code>uss-voyager-ncc-74656</code></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="420"><img src="gallery/deep-space-nine.svg" width="96" height="96" alt="deep-space-nine"><br><code>deep-space-nine</code></td>
+<td align="center" valign="top" width="420"><img src="gallery/klingon-bird-of-prey.svg" width="96" height="96" alt="klingon-bird-of-prey"><br><code>klingon-bird-of-prey</code></td>
 </tr>
 </table>
 
@@ -105,14 +109,16 @@ Put the start for your installation method in front of the name, such as `star-t
 
 <table>
 <tr>
-<td align="center" width="280"><img src="gallery/andorian-empire.svg" width="96" height="96" alt="andorian-empire"><br><code>andorian-empire</code></td>
-<td align="center" width="280"><img src="gallery/bajor.svg" width="96" height="96" alt="bajor"><br><code>bajor</code></td>
-<td align="center" width="280"><img src="gallery/borg-collective.svg" width="96" height="96" alt="borg-collective"><br><code>borg-collective</code></td>
+<td align="center" valign="top" width="420"><img src="gallery/andorian-empire.svg" width="96" height="96" alt="andorian-empire"><br><code>andorian-empire</code></td>
+<td align="center" valign="top" width="420"><img src="gallery/bajor.svg" width="96" height="96" alt="bajor"><br><code>bajor</code></td>
 </tr>
 <tr>
-<td align="center" width="280"><img src="gallery/cardassian-union.svg" width="96" height="96" alt="cardassian-union"><br><code>cardassian-union</code></td>
-<td align="center" width="280"><img src="gallery/dominion.svg" width="96" height="96" alt="dominion"><br><code>dominion</code></td>
-<td align="center" width="280"><img src="gallery/klingon-empire.svg" width="96" height="96" alt="klingon-empire"><br><code>klingon-empire</code></td>
+<td align="center" valign="top" width="420"><img src="gallery/borg-collective.svg" width="96" height="96" alt="borg-collective"><br><code>borg-collective</code></td>
+<td align="center" valign="top" width="420"><img src="gallery/cardassian-union.svg" width="96" height="96" alt="cardassian-union"><br><code>cardassian-union</code></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="420"><img src="gallery/dominion.svg" width="96" height="96" alt="dominion"><br><code>dominion</code></td>
+<td align="center" valign="top" width="420"><img src="gallery/klingon-empire.svg" width="96" height="96" alt="klingon-empire"><br><code>klingon-empire</code></td>
 </tr>
 </table>
 
@@ -120,13 +126,15 @@ Put the start for your installation method in front of the name, such as `star-t
 
 <table>
 <tr>
-<td align="center" width="280"><img src="gallery/andorian-face.svg" width="96" height="96" alt="andorian-face"><br><code>andorian-face</code></td>
-<td align="center" width="280"><img src="gallery/borg-drone.svg" width="96" height="96" alt="borg-drone"><br><code>borg-drone</code></td>
-<td align="center" width="280"><img src="gallery/data.svg" width="96" height="96" alt="data"><br><code>data</code></td>
+<td align="center" valign="top" width="420"><img src="gallery/andorian-face.svg" width="96" height="96" alt="andorian-face"><br><code>andorian-face</code></td>
+<td align="center" valign="top" width="420"><img src="gallery/borg-drone.svg" width="96" height="96" alt="borg-drone"><br><code>borg-drone</code></td>
 </tr>
 <tr>
-<td align="center" width="280"><img src="gallery/klingon-face.svg" width="96" height="96" alt="klingon-face"><br><code>klingon-face</code></td>
-<td align="center" width="280"><img src="gallery/vulcan-face.svg" width="96" height="96" alt="vulcan-face"><br><code>vulcan-face</code></td>
+<td align="center" valign="top" width="420"><img src="gallery/data.svg" width="96" height="96" alt="data"><br><code>data</code></td>
+<td align="center" valign="top" width="420"><img src="gallery/klingon-face.svg" width="96" height="96" alt="klingon-face"><br><code>klingon-face</code></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="420"><img src="gallery/vulcan-face.svg" width="96" height="96" alt="vulcan-face"><br><code>vulcan-face</code></td>
 </tr>
 </table>
 
@@ -134,12 +142,12 @@ Put the start for your installation method in front of the name, such as `star-t
 
 <table>
 <tr>
-<td align="center" width="280"><img src="gallery/live-long-and-prosper-outline.svg" width="96" height="96" alt="live-long-and-prosper-outline"><br><code>live-long-and-prosper-outline</code></td>
-<td align="center" width="280"><img src="gallery/live-long-and-prosper-solid.svg" width="96" height="96" alt="live-long-and-prosper-solid"><br><code>live-long-and-prosper-solid</code></td>
-<td align="center" width="280"><img src="gallery/phaser.svg" width="96" height="96" alt="phaser"><br><code>phaser</code></td>
+<td align="center" valign="top" width="420"><img src="gallery/live-long-and-prosper-outline.svg" width="96" height="96" alt="live-long-and-prosper-outline"><br><code>live-long-and-prosper-outline</code></td>
+<td align="center" valign="top" width="420"><img src="gallery/live-long-and-prosper-solid.svg" width="96" height="96" alt="live-long-and-prosper-solid"><br><code>live-long-and-prosper-solid</code></td>
 </tr>
 <tr>
-<td align="center" width="280"><img src="gallery/klingon-bat-leth.svg" width="96" height="96" alt="klingon-bat-leth"><br><code>klingon-bat-leth</code></td>
+<td align="center" valign="top" width="420"><img src="gallery/phaser.svg" width="96" height="96" alt="phaser"><br><code>phaser</code></td>
+<td align="center" valign="top" width="420"><img src="gallery/klingon-bat-leth.svg" width="96" height="96" alt="klingon-bat-leth"><br><code>klingon-bat-leth</code></td>
 </tr>
 </table>
 <!-- gallery:end -->

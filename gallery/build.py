@@ -17,7 +17,7 @@ ICONS = ROOT / "StarTrek"
 PREVIEWS = ROOT / "gallery"
 README = ROOT / "README.md"
 START, END = "<!-- gallery:start -->", "<!-- gallery:end -->"
-COLUMNS = 3
+COLUMNS = 2  # Three do not fit on a phone, and GitHub then shrinks the tiles unevenly.
 
 # A new icon must be added to one of these groups.
 GROUPS = {
@@ -67,7 +67,7 @@ def table(names):
         lines.append("<tr>")
         for name in names[i:i + COLUMNS]:
             lines.append(
-                f'<td align="center" width="280"><img src="gallery/{name}.svg" width="96" height="96" '
+                f'<td align="center" valign="top" width="420"><img src="gallery/{name}.svg" width="96" height="96" '
                 f'alt="{name}"><br><code>{name}</code></td>'
             )
         lines.append("</tr>")
