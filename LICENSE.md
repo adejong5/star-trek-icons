@@ -16,7 +16,7 @@ These were scaled or simplified from the originals to work as icons.
 | `borg-drone` | Noun Project / Icons8 | Public domain | [Original](https://thenounproject.com/icon/borg-14249/) |
 | `data` | Noun Project / Clayton Meador | CC BY 3.0 | [Original](https://thenounproject.com/icon/man-15408/) |
 | `deep-space-nine` | Noun Project / Chris | CC BY 3.0 | [Original](https://thenounproject.com/icon/deep-space-nine-574903/) |
-| `federation-full` | Figma Community / Federation Logos from "Star Trek" (publisher not yet identified). Provided by Mert the Macaron Killer. | CC BY 4.0 | [Likely original](https://www.figma.com/community/file/1274794646557807254/federation-logos-from-star-trek). Also closely matches [this public domain flag](https://commons.wikimedia.org/wiki/File:United_Federation_of_Planets_Flag.svg) by Peppo. |
+| `federation-full` | Figma Community / [Lauren Herda](https://www.figma.com/@herda). Provided by Mert the Macaron Killer. | CC BY 4.0 | [Likely original](https://www.figma.com/community/file/1274794646557807254/federation-logos-from-star-trek). Also closely matches [this public domain flag](https://commons.wikimedia.org/wiki/File:United_Federation_of_Planets_Flag.svg) by Peppo. |
 | `klingon-bat-leth` | Game-icons.net / Delapouite | CC BY 3.0 | [Original](https://github.com/game-icons/icons/blob/master/delapouite/bat-leth.svg) |
 | `klingon-bird-of-prey` | Noun Project / Philip Glenn | CC BY 3.0 | [Original](https://thenounproject.com/icon/bird-of-prey-32303/) |
 | `klingon-face` | Noun Project / Icons8 | Public domain | [Original](https://thenounproject.com/icon/klingon-14248/) |
