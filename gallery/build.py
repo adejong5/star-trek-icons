@@ -68,7 +68,7 @@ def table(names):
         for name in names[i:i + COLUMNS]:
             lines.append(
                 f'<td align="center" width="280"><img src="gallery/{name}.svg" width="96" height="96" '
-                f'alt="{name}"><br><code>local:StarTrek/{name}</code></td>'
+                f'alt="{name}"><br><code>{name}</code></td>'
             )
         lines.append("</tr>")
     lines.append("</table>")

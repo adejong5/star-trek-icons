@@ -1,6 +1,6 @@
 # License
 
-Star Trek Icons © 2026 by [Andrew DeJong](https://github.com/adejong5). Andrew's own icons are licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). You may share and adapt them for noncommercial purposes as long as you give credit.
+Star Trek Icons © 2026 by [Andrew DeJong](https://github.com/adejong5). Andrew's own icons are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may share and adapt them as long as you give credit.
 
 Icons made by other people keep the license of the original, listed below. The creator and license of every icon are also in the metadata inside its svg. Any icon not in this table is Andrew's own.
 
