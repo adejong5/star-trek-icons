@@ -12,7 +12,7 @@ A set of icon svgs from Star Trek. Some of these are hand drawn. Others are sour
 - Icons are available using "local:StarTrek/..." in the icon fields.
 
 # License
-Andrew's own icons are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Icons from other creators keep their original licenses, which are listed in [LICENSE.md](LICENSE.md) and in the metadata inside each svg.
+Andrew's own icons are licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Icons from other creators keep their original licenses, which are listed in [LICENSE.md](LICENSE.md) and in the metadata inside each svg.
 
 # Disclaimer
 This project is a non-commercial fan production. *Star Trek* and all related marks, logos, and characters are solely owned by CBS Studios Inc. This fan production is not endorsed by, sponsored by, nor affiliated with CBS, Paramount Pictures, or any other *Star Trek* franchise.

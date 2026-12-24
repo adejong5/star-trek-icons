@@ -1,6 +1,6 @@
 # License
 
-Star Trek Icons © 2026 by [Andrew DeJong](https://github.com/adejong5). Andrew's own icons are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may share and adapt them as long as you give credit.
+Star Trek Icons © 2026 by [Andrew DeJong](https://github.com/adejong5). Andrew's own icons are licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). You may share and adapt them for noncommercial purposes as long as you give credit.
 
 Icons made by other people keep the license of the original, listed below. The creator and license of every icon are also in the metadata inside its svg. Any icon not in this table is Andrew's own.
 
@@ -14,14 +14,14 @@ These were scaled or simplified from the originals to work as icons.
 | --- | --- | --- | --- |
 | `andorian-face` | Noun Project / Icons8 | Public domain | [Original](https://thenounproject.com/icon/andorian-14247/) |
 | `borg-drone` | Noun Project / Icons8 | Public domain | [Original](https://thenounproject.com/icon/borg-14249/) |
-| `data` | Noun Project / Clayton Meador | CC BY 3.0 | Not located |
+| `data` | Noun Project / Clayton Meador | CC BY 3.0 | [Original](https://thenounproject.com/icon/man-15408/) |
 | `deep-space-nine` | Noun Project / Chris | CC BY 3.0 | [Original](https://thenounproject.com/icon/deep-space-nine-574903/) |
-| `federation-full` | Mert the Macaron Killer | CC BY 4.0 | Not located |
+| `federation-full` | Mert the Macaron Killer | CC BY 4.0 | Not located. The drawing closely matches [this public domain flag](https://commons.wikimedia.org/wiki/File:United_Federation_of_Planets_Flag.svg) by Peppo. |
 | `klingon-bat-leth` | Game-icons.net / Delapouite | CC BY 3.0 | [Original](https://github.com/game-icons/icons/blob/master/delapouite/bat-leth.svg) |
 | `klingon-bird-of-prey` | Noun Project / Philip Glenn | CC BY 3.0 | [Original](https://thenounproject.com/icon/bird-of-prey-32303/) |
 | `klingon-face` | Noun Project / Icons8 | Public domain | [Original](https://thenounproject.com/icon/klingon-14248/) |
-| `live-long-and-prosper-outline` | Noun Project / Tom Fricker | CC BY 3.0 | Not located |
-| `live-long-and-prosper-solid` | Noun Project / Tom Fricker | CC BY 3.0 | Not located |
+| `live-long-and-prosper-outline` | Noun Project / Tom Fricker | CC BY 3.0 | [Original](https://thenounproject.com/icon/star-trek-hand-4002113/) |
+| `live-long-and-prosper-solid` | Noun Project / Tom Fricker | CC BY 3.0 | [Original](https://thenounproject.com/icon/star-trek-hand-4002102/) |
 | `phaser` | Noun Project / Nate Holland | CC BY 3.0 | [Original](https://thenounproject.com/icon/phaser-42989/) |
 | `starfleet-command-star` | Noun Project / Chris | CC BY 3.0 | [Original](https://thenounproject.com/icon/command-star-561781/) |
 | `starfleet-delta` | Noun Project / Chris | CC BY 3.0 | [Original](https://thenounproject.com/icon/delta-561689/) |
