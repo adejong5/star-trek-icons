@@ -5,7 +5,7 @@ A set of icon svgs from Star Trek. Some of these are hand drawn. Others are sour
 
 # Integration into Home Assistant
 - Add the [Custom Icons integration found here](https://github.com/thomasloven/hass-custom_icons?tab=readme-ov-file).
-- Copy the "StarTrek" folder from this repository to the <config>/custom_icons folder created by the integration.
+- Copy the "StarTrek" folder from this repository to the `<config>/custom_icons` folder created by the integration.
 - Press the "Reload" button on the Custom Icon integration's Settings page.
 - Refresh your browser, discarding the cache (F12 > Network > Disable Cache > F5).
 - Icons are available using "local:StarTrek/..." in the icon fields. The full names are in the [gallery](#gallery).
