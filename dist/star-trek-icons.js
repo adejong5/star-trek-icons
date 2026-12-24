@@ -1,6 +1,6 @@
 /*
  * Star Trek Icons: https://github.com/adejong5/star-trek-icons
- * Built by pack/build.py, do not edit. See LICENSE.md and the disclaimer in README.md.
+ * Built by pack/build.py, do not edit. See NOTICE, CREDITS.md and the disclaimer in README.md.
  * Creator, license and source of each icon, converted to a single path here:
  *
  * andorian-empire: https://github.com/adejong5, http://creativecommons.org/licenses/by/4.0/

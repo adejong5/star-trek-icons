@@ -152,10 +152,14 @@ uv run pack/build.py
 python3 gallery/build.py
 ```
 
-The first command needs [uv](https://docs.astral.sh/uv/).
+The first command needs [uv](https://docs.astral.sh/uv/). If the icon is not your own, also credit it in `CREDITS.md` and `NOTICE`.
+
+People who installed from the Marketplace get the change when you publish a new GitHub release.
 
 # License
-Andrew's own icons are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Icons from other creators keep their original licenses, which are listed in [LICENSE.md](LICENSE.md) and in the metadata inside each svg.
+The code and packaging are licensed under [Apache 2.0](LICENSE). If you redistribute them, keep the credits in [NOTICE](NOTICE).
+
+The icons have their own licenses. Andrew's own icons are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Icons from other creators keep their original licenses, which are listed in [CREDITS.md](CREDITS.md) and in the metadata inside each svg.
 
 # Disclaimer
 This project is a non-commercial fan production. *Star Trek* and all related marks, logos, and characters are solely owned by CBS Studios Inc. This fan production is not endorsed by, sponsored by, nor affiliated with CBS, Paramount Pictures, or any other *Star Trek* franchise.

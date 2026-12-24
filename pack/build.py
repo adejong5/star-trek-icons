@@ -134,7 +134,7 @@ def main():
     data = ",\n".join(f"  {json.dumps(name)}: {json.dumps(icon)}" for name, icon in icons.items())
     text = (
         "/*\n * Star Trek Icons: https://github.com/adejong5/star-trek-icons\n"
-        " * Built by pack/build.py, do not edit. See LICENSE.md and the disclaimer in README.md.\n"
+        " * Built by pack/build.py, do not edit. See NOTICE, CREDITS.md and the disclaimer in README.md.\n"
         " * Creator, license and source of each icon, converted to a single path here:\n *\n"
         + "\n".join(credits) + "\n */\n"
         + LOADER.read_text(encoding="utf-8").replace("/* ICONS */", "\n" + data + "\n")

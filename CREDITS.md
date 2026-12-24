@@ -1,4 +1,6 @@
-# License
+# Icon licenses and credits
+
+This file covers the icon artwork: the svgs in `StarTrek`, and the copies of them in `dist` and `gallery`. Everything else in this repository, such as the code that builds and loads the icon pack, is licensed under [Apache 2.0](LICENSE).
 
 Star Trek Icons © 2026 by [Andrew DeJong](https://github.com/adejong5). Andrew's own icons are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may share and adapt them as long as you give credit.
 
