@@ -4,6 +4,8 @@ Star Trek Icons © 2026 by [Andrew DeJong](https://github.com/adejong5). Andrew'
 
 Icons made by other people keep the license of the original, listed below. The creator and license of every icon are also in the metadata inside its svg. Any icon not in this table is Andrew's own.
 
+The previews in `gallery/` are the same icons in white on a colored tile, under the same licenses.
+
 These licenses cover only the icon artwork. They grant no rights in *Star Trek* or its marks, logos, and characters. See the [disclaimer](README.md#disclaimer).
 
 ## Icons from other creators

@@ -1,0 +1,105 @@
+#!/usr/bin/env python3
+"""Rebuild the icon gallery in README.md.
+
+Run this after adding, renaming or changing an icon in StarTrek/:
+
+    python3 gallery/build.py
+
+The icons have no color of their own, so they would be black on black in
+GitHub's dark mode. Each preview puts the icon in white on a colored tile.
+"""
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+ICONS = ROOT / "StarTrek"
+PREVIEWS = ROOT / "gallery"
+README = ROOT / "README.md"
+START, END = "<!-- gallery:start -->", "<!-- gallery:end -->"
+COLUMNS = 3
+
+# A new icon must be added to one of these groups.
+GROUPS = {
+    "Starfleet and the Federation": [
+        "starfleet-badge", "starfleet-badge-outline", "starfleet-delta",
+        "starfleet-star", "starfleet-star-outline", "starfleet-command-star",
+        "starfleet-star-badge", "starfleet-star-badge-outline",
+        "federation-full", "federation-sparse",
+    ],
+    "Ships and stations": [
+        "uss-enterprise-nx-01-solid", "uss-enterprise-ncc-1701",
+        "uss-enterprise-ncc-1701-solid", "uss-enterprise-ncc-1701-a",
+        "uss-enterprise-ncc-1701-b", "uss-enterprise-ncc-1701-d",
+        "uss-defiant-nx-74205", "uss-voyager-ncc-74656",
+        "deep-space-nine", "klingon-bird-of-prey",
+    ],
+    "Other powers": [
+        "andorian-empire", "bajor", "borg-collective", "cardassian-union",
+        "dominion", "klingon-empire",
+    ],
+    "Characters and species": [
+        "andorian-face", "borg-drone", "data", "klingon-face", "vulcan-face",
+    ],
+    "Gestures and gear": [
+        "live-long-and-prosper-outline", "live-long-and-prosper-solid",
+        "phaser", "klingon-bat-leth",
+    ],
+}
+
+
+def preview(svg):
+    """Return the icon, metadata included, in white on a colored tile."""
+    svg = svg[re.search(r"<svg\b", svg).start():].strip()
+    tag = re.match(r"<svg\b[^>]*>", svg).group()
+    inner = re.sub(r'\s(?:width|height|x|y)="[^"]*"', "", tag)
+    inner = inner.replace("<svg", '<svg x="16" y="16" width="64" height="64"', 1)
+    return (
+        '<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">'
+        '<rect width="96" height="96" rx="16" fill="#668"/>'
+        f'<g fill="#fff">{inner}{svg[len(tag):]}</g></svg>\n'
+    )
+
+
+def table(names):
+    lines = ["<table>"]
+    for i in range(0, len(names), COLUMNS):
+        lines.append("<tr>")
+        for name in names[i:i + COLUMNS]:
+            lines.append(
+                f'<td align="center" width="280"><img src="gallery/{name}.svg" width="96" height="96" '
+                f'alt="{name}"><br><code>local:StarTrek/{name}</code></td>'
+            )
+        lines.append("</tr>")
+    lines.append("</table>")
+    return "\n".join(lines)
+
+
+def main():
+    icons = {path.stem: path for path in ICONS.glob("*.svg")}
+    grouped = [name for names in GROUPS.values() for name in names]
+    problems = [f"{n}: not in a group in gallery/build.py" for n in sorted(icons.keys() - set(grouped))]
+    problems += [f"{n}: listed in gallery/build.py but not in StarTrek/" for n in sorted(set(grouped) - icons.keys())]
+    problems += [f"{n}: listed more than once" for n in sorted({n for n in grouped if grouped.count(n) > 1})]
+    if problems:
+        sys.exit("\n".join(problems))
+
+    readme = README.read_text(encoding="utf-8")
+    if START not in readme or END not in readme:
+        sys.exit(f"README.md needs the {START} and {END} markers")
+
+    for old in PREVIEWS.glob("*.svg"):
+        if old.stem not in icons:
+            old.unlink()
+    for name, path in icons.items():
+        (PREVIEWS / f"{name}.svg").write_text(preview(path.read_text(encoding="utf-8")), encoding="utf-8")
+
+    body = "\n\n".join(f"### {title}\n\n{table(names)}" for title, names in GROUPS.items())
+    before, rest = readme.split(START, 1)
+    after = rest.split(END, 1)[1]
+    README.write_text(f"{before}{START}\n{body}\n{END}{after}", encoding="utf-8")
+    print(f"Built the gallery with {len(icons)} icons")
+
+
+if __name__ == "__main__":
+    main()
