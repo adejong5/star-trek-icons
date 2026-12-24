@@ -154,7 +154,7 @@ python3 gallery/build.py
 
 The first command needs [uv](https://docs.astral.sh/uv/). If the icon is not your own, also credit it in `CREDITS.md` and `NOTICE`.
 
-People who installed from the Marketplace get the change when you publish a new GitHub release.
+People who installed from the Marketplace get the change once it is on the `main` branch. If you ever publish a GitHub release, they get new releases instead.
 
 # License
 The code and packaging are licensed under [Apache 2.0](LICENSE). If you redistribute them, keep the credits in [NOTICE](NOTICE).
