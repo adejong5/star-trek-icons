@@ -1,7 +1,7 @@
 # Star Trek Icons
 A set of icon svgs from Star Trek. Some of these are hand drawn. Others are sourced and scaled from [The Noun Project](https://thenounproject.com) and [Game-icons.net](https://game-icons.net). All attributions are included in the xml inside each svg.  
 
-![Slideshow of all 35 icons with their names](icons.gif)
+![Slideshow of 35 icons with their names](icons.gif)
 
 # Installation
 There are three ways to add the icons to Home Assistant. The icon names are the same in each, only the part in front differs:
@@ -77,6 +77,9 @@ Put the start for your installation method in front of the name, such as `star-t
 <tr>
 <td align="center" valign="top" width="420"><img src="gallery/federation-full.svg" width="96" height="96" alt="federation-full"><br><code>federation-full</code></td>
 <td align="center" valign="top" width="420"><img src="gallery/federation-sparse.svg" width="96" height="96" alt="federation-sparse"><br><code>federation-sparse</code></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="420"><img src="gallery/daystrom-institute.svg" width="96" height="96" alt="daystrom-institute"><br><code>daystrom-institute</code></td>
 </tr>
 </table>
 

@@ -25,7 +25,7 @@ GROUPS = {
         "starfleet-badge", "starfleet-badge-outline", "starfleet-delta",
         "starfleet-star", "starfleet-star-outline", "starfleet-command-star",
         "starfleet-star-badge", "starfleet-star-badge-outline",
-        "federation-full", "federation-sparse",
+        "federation-full", "federation-sparse", "daystrom-institute",
     ],
     "Ships and stations": [
         "uss-enterprise-nx-01-solid", "uss-enterprise-ncc-1701",
