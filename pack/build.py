@@ -84,6 +84,11 @@ def path_data(path):
     out = []
     for verb, points in path.segments:
         if verb == "qCurveTo":
+            if points[-1] is None:
+                # An outline of curves only has no start point: use one halfway.
+                start = tuple((a + b) / 2 for a, b in zip(points[-2], points[0]))
+                points = (*points[:-1], start)
+                out.append("M" + " ".join(number(n) for n in start))
             # Points between two control points are implied: halfway between them.
             for i, control in enumerate(points[:-1]):
                 last = i == len(points) - 2
