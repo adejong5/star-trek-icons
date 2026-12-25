@@ -103,18 +103,19 @@ Put the start for your installation method in front of the name, such as `star-t
 <td align="center" valign="top" width="420"><img src="gallery/uss-voyager-ncc-74656.svg" width="96" height="96" alt="uss-voyager-ncc-74656"><br><code>uss-voyager-ncc-74656</code></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="420"><img src="gallery/shuttlecraft-galileo.svg" width="96" height="96" alt="shuttlecraft-galileo"><br><code>shuttlecraft-galileo</code></td>
 <td align="center" valign="top" width="420"><img src="gallery/shuttlecraft-type-15.svg" width="96" height="96" alt="shuttlecraft-type-15"><br><code>shuttlecraft-type-15</code></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="420"><img src="gallery/deep-space-nine.svg" width="96" height="96" alt="deep-space-nine"><br><code>deep-space-nine</code></td>
-</tr>
-<tr>
 <td align="center" valign="top" width="420"><img src="gallery/klingon-bird-of-prey.svg" width="96" height="96" alt="klingon-bird-of-prey"><br><code>klingon-bird-of-prey</code></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="420"><img src="gallery/klingon-d7.svg" width="96" height="96" alt="klingon-d7"><br><code>klingon-d7</code></td>
-</tr>
-<tr>
 <td align="center" valign="top" width="420"><img src="gallery/romulan-warbird.svg" width="96" height="96" alt="romulan-warbird"><br><code>romulan-warbird</code></td>
-<td align="center" valign="top" width="420"><img src="gallery/borg-cube.svg" width="96" height="96" alt="borg-cube"><br><code>borg-cube</code></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="420"><img src="gallery/borg-cube.svg" width="96" height="96" alt="borg-cube"><br><code>borg-cube</code></td>
 <td align="center" valign="top" width="420"><img src="gallery/borg-sphere.svg" width="96" height="96" alt="borg-sphere"><br><code>borg-sphere</code></td>
 </tr>
 </table>
