@@ -40,7 +40,7 @@ GROUPS = {
     ],
     "Characters and species": [
         "andorian-face", "borg-drone", "data", "ferengi-face", "human-face",
-        "klingon-face", "trill-face", "vulcan-face",
+        "klingon-face", "romulan-face", "trill-face", "vulcan-face",
     ],
     "Gestures and gear": [
         "live-long-and-prosper-outline", "live-long-and-prosper-solid",
