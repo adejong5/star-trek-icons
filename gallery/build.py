@@ -36,10 +36,11 @@ GROUPS = {
     ],
     "Other powers": [
         "andorian-empire", "bajor", "borg-collective", "cardassian-union",
-        "dominion", "klingon-empire",
+        "dominion", "ferengi-alliance", "klingon-empire",
     ],
     "Characters and species": [
-        "andorian-face", "borg-drone", "data", "klingon-face", "vulcan-face",
+        "andorian-face", "borg-drone", "data", "ferengi-face", "human-face",
+        "klingon-face", "romulan-face", "trill-face", "vulcan-face",
     ],
     "Gestures and gear": [
         "live-long-and-prosper-outline", "live-long-and-prosper-solid",
