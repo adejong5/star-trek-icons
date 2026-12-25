@@ -137,13 +137,14 @@ Put the start for your installation method in front of the name, such as `star-t
 </tr>
 <tr>
 <td align="center" valign="top" width="420"><img src="gallery/data.svg" width="96" height="96" alt="data"><br><code>data</code></td>
+<td align="center" valign="top" width="420"><img src="gallery/ferengi-face.svg" width="96" height="96" alt="ferengi-face"><br><code>ferengi-face</code></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="420"><img src="gallery/human-face.svg" width="96" height="96" alt="human-face"><br><code>human-face</code></td>
-</tr>
-<tr>
 <td align="center" valign="top" width="420"><img src="gallery/klingon-face.svg" width="96" height="96" alt="klingon-face"><br><code>klingon-face</code></td>
-<td align="center" valign="top" width="420"><img src="gallery/trill-face.svg" width="96" height="96" alt="trill-face"><br><code>trill-face</code></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="420"><img src="gallery/trill-face.svg" width="96" height="96" alt="trill-face"><br><code>trill-face</code></td>
 <td align="center" valign="top" width="420"><img src="gallery/vulcan-face.svg" width="96" height="96" alt="vulcan-face"><br><code>vulcan-face</code></td>
 </tr>
 </table>

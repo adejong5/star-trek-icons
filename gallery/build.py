@@ -39,8 +39,8 @@ GROUPS = {
         "dominion", "ferengi-alliance", "klingon-empire",
     ],
     "Characters and species": [
-        "andorian-face", "borg-drone", "data", "human-face", "klingon-face",
-        "trill-face", "vulcan-face",
+        "andorian-face", "borg-drone", "data", "ferengi-face", "human-face",
+        "klingon-face", "trill-face", "vulcan-face",
     ],
     "Gestures and gear": [
         "live-long-and-prosper-outline", "live-long-and-prosper-solid",
