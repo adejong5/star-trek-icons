@@ -36,7 +36,7 @@ GROUPS = {
     ],
     "Other powers": [
         "andorian-empire", "bajor", "borg-collective", "cardassian-union",
-        "dominion", "klingon-empire",
+        "dominion", "ferengi-alliance", "klingon-empire",
     ],
     "Characters and species": [
         "andorian-face", "borg-drone", "data", "human-face", "klingon-face",

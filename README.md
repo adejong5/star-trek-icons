@@ -121,6 +121,9 @@ Put the start for your installation method in front of the name, such as `star-t
 </tr>
 <tr>
 <td align="center" valign="top" width="420"><img src="gallery/dominion.svg" width="96" height="96" alt="dominion"><br><code>dominion</code></td>
+<td align="center" valign="top" width="420"><img src="gallery/ferengi-alliance.svg" width="96" height="96" alt="ferengi-alliance"><br><code>ferengi-alliance</code></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="420"><img src="gallery/klingon-empire.svg" width="96" height="96" alt="klingon-empire"><br><code>klingon-empire</code></td>
 </tr>
 </table>
