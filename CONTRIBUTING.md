@@ -32,7 +32,7 @@ python3 site/build.py
 python3 -m http.server -d _site
 ```
 
-The names, glow colors and the list of icons too detailed for Spook are at the top of `site/build.py`.
+The names and the list of icons too detailed for Spook are at the top of `site/build.py`. The glow colors are in `gallery/build.py`, because the README gallery uses them too.
 
 ## Releases
 People who installed from the Marketplace get the change once it is on the `main` branch. If a GitHub release is ever published, they get new releases instead.

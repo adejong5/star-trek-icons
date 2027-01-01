@@ -1,7 +1,7 @@
 # Star Trek Icons
 A set of icon svgs from Star Trek. Some of these are hand drawn. Others are sourced and scaled from [The Noun Project](https://thenounproject.com) and [Game-icons.net](https://game-icons.net). All attributions are included in the xml inside each svg.  
 
-![Slideshow of 35 icons with their names](icons.gif)
+![Slideshow of icons and their names, in white on a starfield with a colored glow](icons.gif)
 
 See every icon, search them and copy their names on the [Star Trek Icons site](https://adejong5.github.io/star-trek-icons/).
 
