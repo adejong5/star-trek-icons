@@ -3,6 +3,8 @@ A set of icon svgs from Star Trek. Some of these are hand drawn. Others are sour
 
 ![Slideshow of 35 icons with their names](icons.gif)
 
+See every icon, search them and copy their names on the [Star Trek Icons site](https://adejong5.github.io/star-trek-icons/).
+
 # Installation
 There are three ways to add the icons to Home Assistant. The icon names are the same in each, only the part in front differs:
 
@@ -49,7 +51,7 @@ Spook 6 can [add icons from svg files](https://spook.boo/icons).
 2. Download the icons you want from the [StarTrek folder](StarTrek).
 3. Drop them on the **Icons** page of Spook's panel, up to 20 at a time, and save each one.
 
-`federation-full` is too detailed for Spook, which allows 16 KB for an icon. Use `federation-sparse`, or another method.
+`delta-flyer`, `federation-full`, `human-face` and `romulan-warbird` are too detailed for Spook, which allows 16 KB for an icon. Use another method for those.
 
 # Gallery
 Put the start for your installation method in front of the name, such as `star-trek:` or `local:StarTrek/`. The icons have no color of their own, so in Home Assistant they follow your theme and entity colors.

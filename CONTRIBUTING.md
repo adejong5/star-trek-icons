@@ -24,5 +24,15 @@ python3 gallery/build.py
 
 The first command needs [uv](https://docs.astral.sh/uv/). `icons.gif`, at the top of the README, is not rebuilt by these commands.
 
+## The site
+The [documentation site](https://adejong5.github.io/star-trek-icons/) is built from the icon pack, the groups in `gallery/build.py`, `CREDITS.md` and `README.md`. GitHub rebuilds it on each push to `main`, so there is nothing to commit. To see it on your computer:
+
+```sh
+python3 site/build.py
+python3 -m http.server -d _site
+```
+
+The names, glow colors and the list of icons too detailed for Spook are at the top of `site/build.py`.
+
 ## Releases
 People who installed from the Marketplace get the change once it is on the `main` branch. If a GitHub release is ever published, they get new releases instead.
