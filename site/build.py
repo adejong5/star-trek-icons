@@ -23,7 +23,7 @@ REPO = "https://github.com/adejong5/star-trek-icons"
 
 sys.path.insert(0, str(ROOT / "gallery"))
 sys.dont_write_bytecode = True
-from build import GROUPS  # noqa: E402
+from build import GROUPS, glow  # noqa: E402
 
 # Shown on the filter buttons. A group that is not here uses its full name.
 SHORT = {
@@ -46,15 +46,6 @@ TITLES = {
     "shuttlecraft-galileo": "Shuttlecraft Galileo",
     "shuttlecraft-type-15": "Shuttlecraft Type 15",
 }
-
-# The glow behind an icon: the first pattern found in its name wins.
-GLOWS = [
-    ("klingon", "#8a1616"), ("borg", "#145235"), ("romulan", "#1f5f56"),
-    ("vulcan|daystrom", "#83401a"), ("andorian", "#1d569a"), ("ferengi", "#8f4d0e"),
-    ("cardassian|deep-space", "#654021"), ("bajor", "#8c3430"),
-    ("dominion|trill", "#583484"), ("data|phaser|live-long", "#625114"),
-    ("uss-|shuttlecraft|delta-flyer", "#2b4f70"), ("", "#1e449b"),
-]
 
 # Spook allows 16 KB for an icon, measured after it has cleaned the svg.
 TOO_DETAILED_FOR_SPOOK = {"delta-flyer", "federation-full", "human-face", "romulan-warbird"}
@@ -143,10 +134,9 @@ def short_license(name):
 def tile(name, group):
     credit = CREDITS.get(name)
     by = f"{credit['place']} / {plain(credit['person'])}" if credit else "Andrew DeJong"
-    glow = next(color for pattern, color in GLOWS if re.search(pattern, name))
     spook = " data-no-spook" if name in TOO_DETAILED_FOR_SPOOK else ""
     return (
-        f'<li><a class="tile" href="#{name}" data-group="{group}" data-glow="{glow}"'
+        f'<li><a class="tile" href="#{name}" data-group="{group}" data-glow="{glow(name)}"'
         f' data-by="{html.escape(by)}, {short_license(name)}"{spook}>'
         f"{drawing(name)}<span>{title(name)}</span></a></li>"
     )

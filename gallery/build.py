@@ -6,7 +6,8 @@ Run this after adding, renaming or changing an icon in StarTrek/:
     python3 gallery/build.py
 
 The icons have no color of their own, so they would be black on black in
-GitHub's dark mode. Each preview puts the icon in white on a colored tile.
+GitHub's dark mode. Each preview puts the icon in white on a dark tile with a
+glow, like the viewscreen on the documentation site.
 """
 import re
 import sys
@@ -50,16 +51,31 @@ GROUPS = {
     ],
 }
 
+# The glow behind an icon: the first pattern found in its name wins.
+GLOWS = [
+    ("klingon", "#8a1616"), ("borg", "#145235"), ("romulan", "#1f5f56"),
+    ("vulcan|daystrom", "#83401a"), ("andorian", "#1d569a"), ("ferengi", "#8f4d0e"),
+    ("cardassian|deep-space", "#654021"), ("bajor", "#8c3430"),
+    ("dominion|trill", "#583484"), ("data|phaser|live-long", "#625114"),
+    ("uss-|shuttlecraft|delta-flyer", "#2b4f70"), ("", "#1e449b"),
+]
 
-def preview(svg):
-    """Return the icon, metadata included, in white on a colored tile."""
+
+def glow(name):
+    return next(color for pattern, color in GLOWS if re.search(pattern, name))
+
+
+def preview(name, svg):
+    """Return the icon, metadata included, in white on a glowing tile."""
     svg = svg[re.search(r"<svg\b", svg).start():].strip()
     tag = re.match(r"<svg\b[^>]*>", svg).group()
     inner = re.sub(r'\s(?:width|height|x|y)="[^"]*"', "", tag)
-    inner = inner.replace("<svg", '<svg x="16" y="16" width="64" height="64"', 1)
+    inner = inner.replace("<svg", '<svg x="12" y="12" width="72" height="72"', 1)
     return (
         '<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">'
-        '<rect width="96" height="96" rx="16" fill="#668"/>'
+        '<radialGradient id="tile-glow" cx=".5" cy=".42" r=".85">'
+        f'<stop stop-color="{glow(name)}"/><stop offset="1" stop-color="#07080a"/></radialGradient>'
+        '<rect width="96" height="96" fill="url(#tile-glow)"/>'
         f'<g fill="#fff">{inner}{svg[len(tag):]}</g></svg>\n'
     )
 
@@ -95,7 +111,7 @@ def main():
         if old.stem not in icons:
             old.unlink()
     for name, path in icons.items():
-        (PREVIEWS / f"{name}.svg").write_text(preview(path.read_text(encoding="utf-8")), encoding="utf-8")
+        (PREVIEWS / f"{name}.svg").write_text(preview(name, path.read_text(encoding="utf-8")), encoding="utf-8")
 
     body = "\n\n".join(f"### {title}\n\n{table(names)}" for title, names in GROUPS.items())
     before, rest = readme.split(START, 1)
