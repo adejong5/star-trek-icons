@@ -4,6 +4,7 @@
   const REPO = "https://github.com/adejong5/star-trek-icons";
   const START = "klingon-bird-of-prey";
   const AROUND = 6;
+  const SECONDS = 5;
   const $ = (id) => document.getElementById(id);
 
   const icons = [...document.querySelectorAll(".tile")].map((tile) => ({
@@ -18,6 +19,7 @@
   let method = methods[0];
   let group = "";
   let timer;
+  let slideshow;
 
   const near = (offset) => icons[(((at + offset) % icons.length) + icons.length) % icons.length];
 
@@ -71,8 +73,34 @@
     drawName();
   }
 
+  function play() {
+    clearInterval(slideshow);
+    slideshow = setInterval(() => {
+      // Wait while someone is about to use the icon on screen.
+      const busy = ".details:hover, .near:hover, .ghost:hover, #single :focus-visible:not(#play)";
+      if (document.hidden || document.querySelector(busy)) return;
+      at = icons.indexOf(near(1));
+      draw();
+    }, SECONDS * 1000);
+    drawPlay();
+  }
+
+  function pause() {
+    clearInterval(slideshow);
+    slideshow = undefined;
+    drawPlay();
+  }
+
+  function drawPlay() {
+    const label = slideshow ? "Pause slideshow" : "Play slideshow";
+    $("play").classList.toggle("playing", Boolean(slideshow));
+    $("play").setAttribute("aria-label", label);
+    $("play").title = label;
+  }
+
   // Stepping replaces the address, so going back does not replay every icon.
   function step(by) {
+    pause();
     at = icons.indexOf(near(by));
     history.replaceState(null, "", `#${icons[at].name}`);
     draw();
@@ -96,6 +124,7 @@
     const name = location.hash.slice(1);
     const all = name === "all";
     document.body.classList.toggle("all-icons", all);
+    pause();
     const found = icons.findIndex((icon) => icon.name === name);
     if (found >= 0) at = found;
     draw();
@@ -112,6 +141,7 @@
   }
 
   async function copy() {
+    pause();
     const text = $("code").textContent;
     let copied = true;
     try {
@@ -133,6 +163,7 @@
   }
   for (const button of methods) {
     button.addEventListener("click", () => {
+      pause();
       method = button;
       drawName();
     });
@@ -145,6 +176,14 @@
   }
   $("search").addEventListener("input", filter);
   $("copy").addEventListener("click", copy);
+  $("play").addEventListener("click", () => {
+    if (slideshow) {
+      pause();
+    } else {
+      step(1);
+      play();
+    }
+  });
   addEventListener("hashchange", () => follow(true));
   addEventListener("keydown", (event) => {
     if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
@@ -169,4 +208,6 @@
   }, { passive: true });
 
   follow(false);
+  // A link to one icon stays on it, and so does a browser set to less motion.
+  if (!location.hash && !matchMedia("(prefers-reduced-motion: reduce)").matches) play();
 })();
