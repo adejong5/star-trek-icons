@@ -35,4 +35,12 @@ python3 -m http.server -d _site
 The names and the list of icons too detailed for Spook are at the top of `site/build.py`. The glow colors are in `gallery/build.py`, because the README gallery uses them too.
 
 ## Releases
-People who installed from the Marketplace get the change once it is on the `main` branch. If a GitHub release is ever published, they get new releases instead.
+People who installed from the Marketplace get an update when there is a new release. GitHub publishes one on each push to `main` that changes `dist/star-trek-icons.js`, so changes to the site or the documentation do not reach them.
+
+The version number follows from the icons:
+
+| Change | Example |
+| --- | --- |
+| An icon is removed or renamed | 1.2.3 to 2.0.0 |
+| An icon is added | 1.2.3 to 1.3.0 |
+| Any other change to the icon pack | 1.2.3 to 1.2.4 |
