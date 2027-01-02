@@ -71,12 +71,12 @@ footer a, .links a { display: inline-flex; align-items: center; min-height: 44px
 
 /* Buttons */
 .buttons { display: flex; flex-wrap: wrap; gap: 8px; }
-.buttons button, .main, .all { min-height: 44px; padding: 0 14px; background: var(--soft); }
+.buttons button, .main { min-height: 44px; padding: 0 14px; background: var(--soft); }
 .buttons button span { opacity: .75; }
 .buttons button[aria-pressed="true"] { background: var(--strong); }
-.main, .all { display: inline-flex; align-items: center; justify-content: center; font-weight: 700; text-decoration: none; }
+.main { display: inline-flex; align-items: center; justify-content: center; font-weight: 700; text-decoration: none; }
 .buttons .main, .main { padding: 0 22px; color: var(--ink); background: #fff; }
-:is(.buttons button, .arrow, .all):not(.main):hover, .tile:hover { background: rgba(255, 255, 255, .28); }
+:is(.buttons button, .arrow):not(.main):hover, .tile:hover { background: rgba(255, 255, 255, .28); }
 .main:hover { background: #dfe3e8 !important; }
 
 /* Icons page */
