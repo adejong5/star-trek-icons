@@ -23,7 +23,7 @@ These were scaled or simplified from the originals to work as icons.
 | `federation-full` | Figma Community / [Lauren Herda](https://www.figma.com/@herda). Provided by Mert the Macaron Killer. | CC BY 4.0 | [Likely original](https://www.figma.com/community/file/1274794646557807254/federation-logos-from-star-trek). Also closely matches [this public domain flag](https://commons.wikimedia.org/wiki/File:United_Federation_of_Planets_Flag.svg) by Peppo. |
 | `human-face` | Noun Project / Icons8 | Public domain | [Original](https://thenounproject.com/icon/person-14251/) |
 | `klingon-bat-leth` | Game-icons.net / Delapouite | CC BY 3.0 | [Original](https://github.com/game-icons/icons/blob/master/delapouite/bat-leth.svg) |
-| `klingon-bird-of-prey` | Noun Project / Philip Glenn | CC BY 3.0 | [Original](https://thenounproject.com/icon/bird-of-prey-32303/) |
+| `klingon-bird-of-prey` | Noun Project / Philip Glenn | CC BY 3.0 | [Original](https://thenounproject.com/icon/bird-of-prey-32303/). Flipped to face right. |
 | `klingon-face` | Noun Project / Icons8 | Public domain | [Original](https://thenounproject.com/icon/klingon-14248/) |
 | `live-long-and-prosper-outline` | Noun Project / Tom Fricker | CC BY 3.0 | [Original](https://thenounproject.com/icon/star-trek-hand-4002113/) |
 | `live-long-and-prosper-solid` | Noun Project / Tom Fricker | CC BY 3.0 | [Original](https://thenounproject.com/icon/star-trek-hand-4002102/) |
