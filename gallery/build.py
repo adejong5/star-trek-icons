@@ -34,6 +34,7 @@ GROUPS = {
         "uss-enterprise-ncc-1701-b", "uss-enterprise-ncc-1701-d",
         "uss-enterprise-ncc-1701-e",
         "uss-defiant-nx-74205", "uss-voyager-ncc-74656",
+        "miranda-class",
         "delta-flyer", "shuttlecraft-galileo", "shuttlecraft-type-15",
         "deep-space-nine", "klingon-bird-of-prey", "klingon-d7", "romulan-warbird",
         "borg-cube", "borg-sphere",
@@ -58,7 +59,7 @@ GLOWS = [
     ("vulcan|daystrom", "#83401a"), ("andorian", "#1d569a"), ("ferengi", "#8f4d0e"),
     ("cardassian|deep-space", "#654021"), ("bajor", "#8c3430"),
     ("dominion|trill", "#583484"), ("data|phaser|live-long", "#625114"),
-    ("uss-|shuttlecraft|delta-flyer", "#2b4f70"), ("", "#1e449b"),
+    ("uss-|miranda|shuttlecraft|delta-flyer", "#2b4f70"), ("", "#1e449b"),
 ]
 
 
