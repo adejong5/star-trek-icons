@@ -106,7 +106,7 @@ Put the start for your installation method in front of the name, such as `star-t
 </tr>
 <tr>
 <td align="center" valign="top" width="420"><img src="gallery/uss-voyager-ncc-74656.svg" width="96" height="96" alt="uss-voyager-ncc-74656"><br><code>uss-voyager-ncc-74656</code></td>
-<td align="center" valign="top" width="420"><img src="gallery/miranda-class.svg" width="96" height="96" alt="miranda-class"><br><code>miranda-class</code></td>
+<td align="center" valign="top" width="420"><img src="gallery/uss-reliant-ncc-1864.svg" width="96" height="96" alt="uss-reliant-ncc-1864"><br><code>uss-reliant-ncc-1864</code></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="420"><img src="gallery/delta-flyer.svg" width="96" height="96" alt="delta-flyer"><br><code>delta-flyer</code></td>
