@@ -32,6 +32,7 @@ GROUPS = {
         "uss-enterprise-nx-01-solid", "uss-enterprise-ncc-1701",
         "uss-enterprise-ncc-1701-solid", "uss-enterprise-ncc-1701-a",
         "uss-enterprise-ncc-1701-b", "uss-enterprise-ncc-1701-d",
+        "uss-enterprise-ncc-1701-e",
         "uss-defiant-nx-74205", "uss-voyager-ncc-74656",
         "delta-flyer", "shuttlecraft-galileo", "shuttlecraft-type-15",
         "deep-space-nine", "klingon-bird-of-prey", "klingon-d7", "romulan-warbird",
